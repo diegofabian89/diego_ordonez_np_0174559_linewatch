@@ -1,0 +1,6 @@
+estacion,valor_min,valor_max,umbral_sigma
+CORTE,18.0,22.0,3.0
+ENSAMBLAJE,40.0,55.0,2.5
+PINTURA,60.0,75.0,2.5
+CONTROL_CALIDAD,0.0,5.0,3.0
+EMPAQUETADO,10.0,20.0,2.0
